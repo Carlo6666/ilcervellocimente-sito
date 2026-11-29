@@ -7,3 +7,10 @@
 - [Guida al progetto e alle fonti](https://www.ilcervellocimente.com/guida/)
 - [Sito dell'autore](https://rivacarlo.it/)
 - [Canale YouTube](https://www.youtube.com/@ilcervellocimente)
+
+## Guide in cinque lingue
+- [IT](https://www.ilcervellocimente.com/guida/)
+- [EN](https://www.ilcervellocimente.com/guida/en/)
+- [FR](https://www.ilcervellocimente.com/guida/fr/)
+- [ES](https://www.ilcervellocimente.com/guida/es/)
+- [DE](https://www.ilcervellocimente.com/guida/de/)
